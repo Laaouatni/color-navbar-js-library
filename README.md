@@ -1,4 +1,5 @@
 # color-navbar-js-library
+![Repository views](https://visitor-badge.laobi.icu/badge?page_id=Laaouatni/color-navbar-js-library)
 
 ![ezgif com-gif-maker (31)](https://user-images.githubusercontent.com/94779582/179071442-6f6f07cd-1c5e-41ab-8d88-9ac2f564941b.gif)
 
